@@ -1,7 +1,32 @@
 # data-science-cultural-revolution
 Exploring data pipelines, revolutions, and cultural change. This repo connects my fraud detection project insights with a broader reflection on how humanity has always sought to refine—nature, energy, and now information.
 
-<img width="1024" height="1024" alt="Pipeline" src="https://github.com/user-attachments/assets/838322c5-f884-4b98-a7f3-565a4fdb402c" />
+Not Just a Job: Data Science as a Cultural Revolution
+
+This repository hosts my essay “Not Just a Job: Data Science as a Cultural Revolution”, where I reflect on the parallels between humanity’s history of refinement — from agriculture and industry to energy and digital revolutions — and today’s age of data.
+
+🌍 Key Themes
+
+Humanity’s story of refinement: from making fruits sweeter to harnessing energy.
+
+Pipelines as modern dams: how raw, chaotic data becomes structured, valuable insight.
+
+The Data Revolution: why processing data is the cultural and intellectual challenge of our time.
+
+The Future: from a data-driven world to a data-directed age.
+
+📖 Essay
+
+You can read the full article here or on my LinkedIn Article
+
+
+
+
+🚀 Why This Repo?
+
+This is not just a technical note  it’s part of my journey into Data Science & FinTech, where I see data not only as numbers, but as art, culture, and the next step of human evolution.
+
+
 
 
 #Not Just a Job: Data Science as a Cultural Revolution
