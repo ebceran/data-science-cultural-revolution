@@ -5,7 +5,7 @@ Not Just a Job: Data Science as a Cultural Revolution
 
 This repository hosts my essay “Not Just a Job: Data Science as a Cultural Revolution”, where I reflect on the parallels between humanity’s history of refinement — from agriculture and industry to energy and digital revolutions — and today’s age of data.
 
-🌍 Key Themes
+## Key Themes
 
 Humanity’s story of refinement: from making fruits sweeter to harnessing energy.
 
@@ -15,21 +15,18 @@ The Data Revolution: why processing data is the cultural and intellectual challe
 
 The Future: from a data-driven world to a data-directed age.
 
-📖 Essay
+## Essay
 
 You can read the full article here or on my LinkedIn Article
+The link : https://www.linkedin.com/pulse/just-job-data-science-cultural-revolution-emine-ceran-zch2e
 
 
-
-
-🚀 Why This Repo?
+ Why This Repo?
 
 This is not just a technical note  it’s part of my journey into Data Science & FinTech, where I see data not only as numbers, but as art, culture, and the next step of human evolution.
 
 
-
-
-#Not Just a Job: Data Science as a Cultural Revolution
+### Not Just a Job: Data Science as a Cultural Revolution
 
 Think of an apple. Thousands of years ago, that apple was nothing like the shiny, sweet, and juicy fruit you hold in your hand today. Humanity first learned to fight against nature, and then gradually learned to cultivate it  making fruits tastier, animals more productive, and living spaces more comfortable.
 
